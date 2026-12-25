@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/three-colour-paris-harrington. This repository is kept as a read-only archive.
+
 # Three colours suffice for long proofs of Paris–Harrington instances
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
